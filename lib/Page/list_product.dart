@@ -56,7 +56,7 @@ final List<Map<String, dynamic>> ProductList2 = [
   },
   {
     "name": "itachi Uchiha",
-    "image": "https://mokura.com.my/wp-content/uploads/2025/08/IMG_7606.jpg",
+    "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAQ21AG2ui8u166NsemCFfBPxg_rte7bhAJZacKceL-spvmQ2t07whmT_umYDSeGxEe8MLvrjeV4RvGq4pizOr2xWOUqdlpZf9HCjyVmTR",
     "price": 27.99,
   },
   {
